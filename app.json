@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Tramory",
+    "slug": "tramory",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Tramory needs your location to map your travel timeline.",
+        "NSPhotoLibraryUsageDescription": "Tramory scans your photos and videos to build your travel diary.",
+        "NSCameraUsageDescription": "Tramory lets you capture new travel memories from the app."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-media-library",
+      "expo-image-picker"
+    ]
+  }
+}
